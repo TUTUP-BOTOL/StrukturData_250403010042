@@ -34,7 +34,7 @@
 #             return 1
 #         return self.count_leaves(node.left) + self.count_leaves(node.right)
 
-from custom_queue import LinkedQueue
+from praktikum_09.custom_queue import LinkedQueue
 
 
 class TreeNode:
