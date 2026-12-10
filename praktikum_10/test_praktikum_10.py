@@ -1,5 +1,5 @@
 import unittest
-from praktikum_10 import BSTNode, BinarySearchTree, left_rotate, right_rotate
+from praktikum_10.praktikum_10 import BSTNode, BinarySearchTree, left_rotate, right_rotate
 class TestBSTAndAVL(unittest.TestCase):
     def setUp(self):
         self.bst = BinarySearchTree()
